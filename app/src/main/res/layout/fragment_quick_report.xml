@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="📋 Quick Report" android:textSize="22sp" android:textStyle="bold"
+        android:paddingBottom="16dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Select Pole:" android:textStyle="bold" android:paddingBottom="8dp"/>
+
+    <Spinner android:id="@+id/spinner_pole"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Report Status (One Tap):" android:textStyle="bold"
+        android:paddingBottom="12dp"/>
+
+    <Button android:id="@+id/btn_working"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:text="✅  WORKING" android:textSize="16sp"
+        android:backgroundTint="#4CAF50" android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btn_fused"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:text="🔴  FUSED / NOT WORKING" android:textSize="16sp"
+        android:backgroundTint="#F44336" android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btn_burning_day"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:text="☀️  BURNING IN DAYTIME" android:textSize="16sp"
+        android:backgroundTint="#FF9800" android:layout_marginBottom="24dp"/>
+
+    <TextView android:id="@+id/tv_complaint_id"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="18sp" android:textStyle="bold"
+        android:textColor="#2196F3" android:gravity="center" android:padding="16dp"/>
+
+</LinearLayout>

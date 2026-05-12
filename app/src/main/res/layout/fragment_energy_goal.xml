@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="⚡ Energy Goal" android:textSize="24sp" android:textStyle="bold"
+        android:gravity="center" android:paddingBottom="8dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Energy saved by reporting daytime burning lamps"
+        android:textSize="14sp" android:gravity="center" android:paddingBottom="32dp"/>
+
+    <TextView android:id="@+id/tv_energy_saved"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="0 kWh" android:textSize="56sp" android:textStyle="bold"
+        android:textColor="#FF9800" android:gravity="center" android:paddingBottom="4dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Saved This Month" android:textSize="16sp"
+        android:gravity="center" android:paddingBottom="32dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Monthly Goal: 100 kWh" android:textStyle="bold"
+        android:paddingBottom="8dp"/>
+
+    <ProgressBar android:id="@+id/progress_energy"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="24dp"
+        android:max="100" android:progress="0"
+        android:progressTint="#FF9800" android:layout_marginBottom="12dp"/>
+
+    <TextView android:id="@+id/tv_report_count"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Daytime reports: 0" android:textSize="16sp"
+        android:gravity="center" android:paddingBottom="32dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="🌙 Night / Day Audit Mode" android:textStyle="bold"
+        android:gravity="center" android:paddingBottom="8dp"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switch_theme"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Enable Dark Mode (Night Audit)"/>
+
+</LinearLayout>

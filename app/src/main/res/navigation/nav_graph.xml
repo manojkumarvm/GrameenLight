@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/poleMapFragment">
+
+    <fragment android:id="@+id/poleMapFragment"
+        android:name="com.example.grameenlight.ui.PoleMapFragment"
+        android:label="Pole Map"/>
+
+    <fragment android:id="@+id/quickReportFragment"
+        android:name="com.example.grameenlight.ui.QuickReportFragment"
+        android:label="Quick Report"/>
+
+    <fragment android:id="@+id/repairTrackerFragment"
+        android:name="com.example.grameenlight.ui.RepairTrackerFragment"
+        android:label="Repair Tracker"/>
+
+    <fragment android:id="@+id/energyGoalFragment"
+        android:name="com.example.grameenlight.ui.EnergyGoalFragment"
+        android:label="Energy Goal"/>
+
+</navigation>
